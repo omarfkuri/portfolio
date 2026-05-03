@@ -48,3 +48,64 @@ const { t } = Astro.props;
 		{t.content}
 	</div>
 </footer>
+
+<style lang="less">
+	
+	footer
+	{
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: .75em;
+
+		padding: 1.5em;
+	}
+
+	.top
+	{
+		display: flex;
+		flex-direction: column;
+		
+		ul, li
+		{
+			all: unset;
+		}
+
+		ul
+		{
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			gap: 1em;
+
+			a
+			{
+				display: flex;
+				align-items: center;
+				gap: .25em;
+
+				text-decoration: none;
+
+				img
+				{
+					width: 1em;
+				}
+
+				span
+				{
+					color: #000;
+				}
+			}
+		}
+	}
+
+	.bottom
+	{
+		display: flex;
+		align-items: center;
+		justify-content: center;
+
+		font-size: .75em;
+	}
+
+</style>
