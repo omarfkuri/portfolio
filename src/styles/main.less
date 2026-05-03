@@ -45,3 +45,23 @@ a
 	margin-inline: auto;
 	max-width: 800px;
 }
+
+.dark
+{
+	background-color: @fg;
+
+	@media (prefers-color-scheme: dark)
+	{
+		background-color: @bg;
+	}
+
+	> *
+	{
+		color: @bg;
+
+		@media (prefers-color-scheme: dark)
+		{
+			color: @fg;
+		}
+	}
+}

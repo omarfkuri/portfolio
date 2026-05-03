@@ -14,12 +14,45 @@ const { t } = Astro.props;
 		<h2>{t.title}</h2>
 
 		<div class="list">
-			{t.items.map(({title, body}) => (
-				<article class="cell cell-1">
-					<h3>{title}</h3>
-					<p>{body}</p>
-				</article>
-			))}
+			{t.items.map(({title, body}) => {
+
+				return (
+					<article class="dark">
+						<h3>{title}</h3>
+						<p>{body}</p>
+					</article>
+				)
+
+			})}
 		</div>
 	</div>
 </section>
+
+<style lang="less">
+	
+	.list
+	{
+		display: grid;
+	  grid-template-columns: repeat(3, 1fr);
+	  grid-template-rows: repeat(3, 1fr);
+		gap: .5em;
+
+		@media (max-width: 800px)
+		{
+			display: flex;
+			flex-direction: column;
+		}
+	}
+
+	article
+	{
+		display: flex;
+		flex-direction: column;
+		justify-content: start;
+		align-items: start;
+		gap: .75em;
+
+		padding: 1em;
+	}
+
+</style>
