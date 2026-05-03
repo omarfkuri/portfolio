@@ -24,6 +24,7 @@ h1, h2, h3, h4, h5, h6
 
 p
 {
+	font-size: .8em;
 	margin: 0;
 }
 
@@ -42,8 +43,16 @@ a
 
 .content
 {
+	display: flex;
+	flex-direction: column;
+
 	margin-inline: auto;
 	max-width: 800px;
+
+	h2
+	{
+		padding-bottom: .75em;
+	}
 }
 
 .dark

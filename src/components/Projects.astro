@@ -12,19 +12,53 @@ const { t } = Astro.props;
 <section>
 	<div class="content">
 		<h2>{t.title}</h2>
+	</div>
 
-		<div class="list">
-			{t.items.map(({title, body, links}) => (
-				<article class="cell cell-1">
-					<h3>{title}</h3>
-					<p>{body}</p>
-					<div class="links">
-						{Object.entries(links).map(([kind, url]) => (
-							<a href={url}>{kind}</a>
-						))}
-					</div>
-				</article>
-			))}
-		</div>
+	<div class="list">
+		{t.items.map(({title, body, links}) => (
+			<article class="cell cell-1">
+				<h3>{title}</h3>
+				<p>{body}</p>
+				<div class="links">
+					{Object.entries(links).map(([kind, url]) => (
+						<a href={url}>{kind}</a>
+					))}
+				</div>
+			</article>
+		))}
 	</div>
 </section>
+
+<style lang="less">
+	@import (reference) "../styles/vars.less";
+	
+	.list
+	{
+		display: flex;
+		gap: .5em;
+
+		overflow-x: scroll;
+
+		scroll-snap-type: x mandatory;
+
+		article
+		{
+			display: flex;
+			flex-direction: column;
+			gap: .25em;
+
+			min-width: 400px;
+			padding: 1em;
+
+			border: 1px solid @fg;
+
+			scroll-snap-align: start;
+
+			@media (max-width: 800px)
+			{
+				min-width: 90%;
+			}
+		}
+	}
+
+</style>
