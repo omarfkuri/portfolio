@@ -1,0 +1,23 @@
+---
+import type { ServicesTranslations } from '../i18n/translation';
+
+
+interface Props {
+	t: ServicesTranslations
+}
+
+const { t } = Astro.props;
+---
+
+<section>
+	<h2>{t.title}</h2>
+
+	<div class="list">
+		{t.items.map(({title, body}) => (
+			<article class="cell cell-1">
+				<h3>{title}</h3>
+				<p>{body}</p>
+			</article>
+		))}
+	</div>
+</section>

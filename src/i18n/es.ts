@@ -3,6 +3,120 @@ import type { Translations } from "./translation";
 export default {
 	lang: "es",
 	title: "Ómar F. Kuri",
-	heading: "Ómar F. Kuri",
-	description: "Desarrollador Full Stack"
+
+	header:
+	{
+		heading: "Ómar F. Kuri",
+		description: "Desarrollador Full Stack",
+		email: "Correo",
+	},
+
+	footer: 
+	{
+		content: "Ómar F. Kuri | 2026"
+	},
+
+	main: 
+	{
+		about: 
+		{
+			title: "Acerca de",
+			body: "Lorem ipsum dolor sit amet consectetur adipisicing elit. "
+				+ "Ut, quaerat rerum, nesciunt totam maxime sint assumenda "
+				+ "itaque beatae ullam, nemo aperiam, molestias obcaecati! "
+				+ "Odio nulla magnam maxime? Fuga optio, deserunt suscipit"
+				+ "tempore ipsa voluptas corrupti voluptatem ducimus nam quo illo."
+		},
+		
+		services: 
+		{
+			title: "Servicios",
+			items: [
+				{
+					title: "Diseño UX/UI",
+					body: "Lorem ipsum dolor sit amet consectetur adipisicing elit. "
+						+ "Ut, quaerat rerum, nesciunt totam maxime sint assumenda "
+						+ "itaque beatae ullam, nemo aperiam, molestias obcaecati!"
+				},
+				{
+					title: "Implementación Web",
+					body: "Lorem ipsum dolor sit amet consectetur adipisicing elit. "
+						+ "Ut, quaerat rerum, nesciunt totam maxime sint assumenda "
+						+ "itaque beatae ullam, nemo aperiam, molestias obcaecati!"
+				},
+				{
+					title: "SEO",
+					body: "Lorem ipsum dolor sit amet consectetur adipisicing elit. "
+						+ "Ut, quaerat rerum, nesciunt totam maxime sint assumenda "
+						+ "itaque beatae ullam, nemo aperiam, molestias obcaecati!"
+				},
+				{
+					title: "Diseño de API",
+					body: "Lorem ipsum dolor sit amet consectetur adipisicing elit. "
+						+ "Ut, quaerat rerum, nesciunt totam maxime sint assumenda "
+						+ "itaque beatae ullam, nemo aperiam, molestias obcaecati!"
+				},
+				{
+					title: "Aplicaciones Web",
+					body: "Lorem ipsum dolor sit amet consectetur adipisicing elit. "
+						+ "Ut, quaerat rerum, nesciunt totam maxime sint assumenda "
+						+ "itaque beatae ullam, nemo aperiam, molestias obcaecati!"
+				},
+				{
+					title: "Despliegue",
+					body: "Lorem ipsum dolor sit amet consectetur adipisicing elit. "
+						+ "Ut, quaerat rerum, nesciunt totam maxime sint assumenda "
+						+ "itaque beatae ullam, nemo aperiam, molestias obcaecati!"
+				},
+			]
+		},
+		
+		projects: 
+		{
+			title: "Proyectos",
+			items: [
+				{
+					title: "Butterfly social",
+					body: "Lorem ipsum dolor sit amet consectetur adipisicing elit. "
+						+ "Ut, quaerat rerum, nesciunt totam maxime sint assumenda "
+						+ "itaque beatae ullam, nemo aperiam, molestias obcaecati!",
+					images: [],
+					links: {
+						repo: "https://github.com/omarfkuri"
+					}
+				},
+				{
+					title: "Projecto de Voxeles",
+					body: "Lorem ipsum dolor sit amet consectetur adipisicing elit. "
+						+ "Ut, quaerat rerum, nesciunt totam maxime sint assumenda "
+						+ "itaque beatae ullam, nemo aperiam, molestias obcaecati!",
+					images: [],
+					links: {
+						repo: "https://github.com/omarfkuri"
+					}
+				},
+				{
+					title: "Páginas de aterrizaje",
+					body: "Lorem ipsum dolor sit amet consectetur adipisicing elit. "
+						+ "Ut, quaerat rerum, nesciunt totam maxime sint assumenda "
+						+ "itaque beatae ullam, nemo aperiam, molestias obcaecati!",
+					images: [],
+					links: {
+						repo: "https://github.com/omarfkuri"
+					}
+				},
+				{
+					title: "Bibliotecas de NPM",
+					body: "Lorem ipsum dolor sit amet consectetur adipisicing elit. "
+						+ "Ut, quaerat rerum, nesciunt totam maxime sint assumenda "
+						+ "itaque beatae ullam, nemo aperiam, molestias obcaecati!",
+					images: [],
+					links: {
+						repo: "https://github.com/omarfkuri"
+					}
+				},
+			]
+		},
+	},
+
 } satisfies Translations

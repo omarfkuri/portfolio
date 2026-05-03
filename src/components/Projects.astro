@@ -1,0 +1,28 @@
+---
+import type { ProjectsTranslations } from '../i18n/translation';
+
+
+interface Props {
+	t: ProjectsTranslations
+}
+
+const { t } = Astro.props;
+---
+
+<section>
+	<h2>{t.title}</h2>
+
+	<div class="list">
+		{t.items.map(({title, body, links}) => (
+			<article class="cell cell-1">
+				<h3>{title}</h3>
+				<p>{body}</p>
+				<div class="links">
+					{Object.entries(links).map(([kind, url]) => (
+						<a href={url}>{kind}</a>
+					))}
+				</div>
+			</article>
+		))}
+	</div>
+</section>

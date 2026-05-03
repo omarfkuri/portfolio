@@ -1,0 +1,52 @@
+---
+import type { HeaderTranslations } from '../i18n/translation';
+
+
+interface Props {
+	t: HeaderTranslations
+}
+
+const { t } = Astro.props;
+---
+
+<header>
+	<div class="top">
+		<h1>{t.heading}</h1>
+		<p>{t.description}</p>
+	</div>
+
+	<nav>
+		<ul>
+			<li>
+				<a class="icon-link" href="/">
+					<img
+						src="/icon/github.svg"
+						loading="lazy"
+						alt="Github logo"
+					/>
+					<span class="text">GitHub</span>
+				</a>
+			</li>
+			<li>
+				<a class="icon-link" href="/">
+					<img
+						src="/icon/linkedin.svg"
+						loading="lazy"
+						alt="LinkedIn logo"
+					/>
+					<span class="text">LinkedIn</span>
+				</a>
+			</li>
+			<li>
+				<a class="icon-link" href="/">
+					<img
+						src="/icon/mail.svg"
+						loading="lazy"
+						alt="Mail logo"
+					/>
+					<span class="text">{t.email}</span>
+				</a>
+			</li>
+		</ul>
+	</nav>
+</header>

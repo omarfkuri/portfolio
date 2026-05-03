@@ -3,6 +3,12 @@ import "../styles/main.less"
 
 import type { Translations } from "../i18n/translation.ts"
 
+import Header from "../components/Header.astro"
+import About from "../components/About.astro"
+import Services from "../components/Services.astro"
+import Projects from "../components/Projects.astro"
+import Footer from "../components/Footer.astro"
+
 interface Props {
 	t: Translations
 }
@@ -21,11 +27,23 @@ const { t } = Astro.props;
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link href="https://fonts.googleapis.com/css2?family=Doto:wght@100..900&display=swap" rel="stylesheet">
 	<link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-	
+
+	<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
 	<title>{t.title}</title>
 </head>
 <body>
-	<h1>{t.heading}</h1>
-	<p>{t.description}</p>
+
+	<Header t={t.header}/>
+
+	<main>
+		<About t={t.main.about}/>
+
+		<Services t={t.main.services}/>
+
+		<Projects t={t.main.projects}/>
+	</main>
+
+	<Footer t={t.footer}/>
 </body>
 </html>

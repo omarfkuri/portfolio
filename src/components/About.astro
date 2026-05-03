@@ -1,0 +1,15 @@
+---
+import type { AboutTranslations } from '../i18n/translation';
+
+
+interface Props {
+	t: AboutTranslations
+}
+
+const { t } = Astro.props;
+---
+
+<section>
+	<h2>{t.title}</h2>
+	<p>{t.body}</p>
+</section>
