@@ -1,0 +1,24 @@
+---
+import type { Translations } from "../i18n/translation.ts"
+
+interface Props {
+	t: Translations
+}
+
+const { t } = Astro.props;
+---
+
+<html lang={t.lang}>
+<head>
+	<meta charset="utf-8" />
+	<!-- <link rel="icon" type="image/svg+xml" href="/favicon.svg" /> -->
+	<!-- <link rel="icon" href="/favicon.ico" /> -->
+	<meta name="viewport" content="width=device-width" />
+	<meta name="generator" content={Astro.generator} />
+	<title>{t.title}</title>
+</head>
+<body>
+	<h1>{t.heading}</h1>
+	<p>{t.description}</p>
+</body>
+</html>
