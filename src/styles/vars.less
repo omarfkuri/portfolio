@@ -1,3 +1,29 @@
+:root
+{
+  --fg: #000;
+  --fg2: #444;
+
+  --bg: #FFF;
+
+  --primary: rebeccapurple;
+
+  @media (prefers-color-scheme: dark)
+  {
+    --fg: #FFF;
+    --fg2: #EEE;
+
+    --bg: #000;
+
+    --primary: mediumpurple;
+  }
+}
+
+@fg: var(--fg);
+@fg2: var(--fg2);
+
+@bg: var(--bg);
+
+@primary: var(--primary);
 
 .titleFont
 {
