@@ -14,9 +14,9 @@ const { t } = Astro.props;
 		<h2>{t.title}</h2>
 	</div>
 
-	<div class="list">
+	<div id="list">
 		{t.items.map(({title, body, links}) => (
-			<article class="cell cell-1">
+			<article>
 				<h3>{title}</h3>
 				<p>{body}</p>
 				<div class="links">
@@ -27,12 +27,46 @@ const { t } = Astro.props;
 			</article>
 		))}
 	</div>
+
+	<div id="controls" class="content">
+		<button>←</button>
+		<button>→</button>
+	</div>
 </section>
+
+<script>
+	
+	const list = document.querySelector("#list") as HTMLDivElement;
+	const first = list.querySelector("article")!;
+	const [prev, next] = [...document.querySelectorAll("#controls button")] as [
+		HTMLButtonElement,
+		HTMLButtonElement,
+	];
+
+	prev.onclick = function()
+	{
+		const { width } = first.getBoundingClientRect();
+		list.scrollBy({
+			left: -width,
+			behavior: "smooth",
+		});
+	}
+
+	next.onclick = function()
+	{
+		const { width } = first.getBoundingClientRect();
+		list.scrollBy({
+			left: width,
+			behavior: "smooth",
+		});
+	}
+
+</script>
 
 <style lang="less">
 	@import (reference) "../styles/vars.less";
 	
-	.list
+	#list
 	{
 		display: flex;
 		gap: .5em;
@@ -58,6 +92,20 @@ const { t } = Astro.props;
 			{
 				min-width: 90%;
 			}
+		}
+	}
+
+	#controls
+	{
+		display: flex;
+		flex-direction: row;
+		justify-content: center;
+		gap: .5em;
+		padding: .5em;
+
+		button
+		{
+			font-size: .75em;
 		}
 	}
 
