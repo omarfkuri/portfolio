@@ -10,7 +10,7 @@ const { t } = Astro.props;
 ---
 
 <header class="dark">
-	<a class="top" href="/">
+	<a class="top" href="">
 		<h1>{t.heading}</h1>
 		<p>{t.description}</p>
 	</a>
@@ -19,19 +19,19 @@ const { t } = Astro.props;
 		<ul>
 			<li>
 				<a 
-					href="/#projects"
+					href="#projects"
 					title="Projects"
 				>{t.sectionTitles.projects}</a>
 			</li>
 			<li>
 				<a 
-					href="/#about"
+					href="#about"
 					title="About"
 				>{t.sectionTitles.about}</a>
 			</li>
 			<li>
 				<a 
-					href="/#services"
+					href="#services"
 					title="Services"
 				>{t.sectionTitles.services}</a>
 			</li>
