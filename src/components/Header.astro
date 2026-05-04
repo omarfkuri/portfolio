@@ -10,10 +10,10 @@ const { t } = Astro.props;
 ---
 
 <header class="dark">
-	<div class="top">
+	<a class="top" href="/">
 		<h1>{t.heading}</h1>
 		<p>{t.description}</p>
-	</div>
+	</a>
 
 	<nav>
 		<ul>
@@ -87,6 +87,8 @@ const { t } = Astro.props;
 
 	.top
 	{
+		all: unset;
+		
 		display: flex;
 		flex-direction: column;
 		gap: .25em;
