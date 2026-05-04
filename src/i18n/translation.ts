@@ -53,9 +53,11 @@ export type FooterTranslations =
 	content: string
 }
 
+export type Lang = "en" | "es";
+
 export type Translations =
 {
-	lang: "en" | "es"
+	lang: Lang
 	title: string
 
 	header: HeaderTranslations
