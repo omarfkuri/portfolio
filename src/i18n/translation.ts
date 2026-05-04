@@ -3,6 +3,12 @@ export type HeaderTranslations =
 	heading: string
 	description: string
 	email: string
+
+	sectionTitles: {
+		about: string
+		projects: string
+		services: string
+	}
 }
 
 export type AboutTranslations =

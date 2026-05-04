@@ -9,6 +9,12 @@ export default {
 		heading: "Omar F. Kuri",
 		description: "Full Stack Developer",
 		email: "Email",
+
+		sectionTitles: {
+			about: "About",
+			projects: "Projects",
+			services: "Services",
+		}
 	},
 
 	footer: 

@@ -18,36 +18,45 @@ const { t } = Astro.props;
 	<nav>
 		<ul>
 			<li>
-				<a href="/#projects">
-					Projects
-				</a>
+				<a 
+					href="/#projects"
+					title="Projects"
+				>{t.sectionTitles.projects}</a>
 			</li>
 			<li>
-				<a href="/#about">
-					About
-				</a>
+				<a 
+					href="/#about"
+					title="About"
+				>{t.sectionTitles.about}</a>
 			</li>
 			<li>
-				<a href="/#services">
-					Services
-				</a>
+				<a 
+					href="/#services"
+					title="Services"
+				>{t.sectionTitles.services}</a>
 			</li>
 		</ul>
 
 		<ul>
 			<li>
-				<a href="/">
+				<a
+					href="https://github.com/omarfkuri"
+					title="GitHub"
+				>
 					<img
 						class="icon"
 						src="/icon/github.svg"
 						loading="lazy"
-						alt="Github logo"
+						alt="GitHub logo"
 					/>
 					<span class="text">GitHub</span>
 				</a>
 			</li>
 			<li>
-				<a href="/">
+				<a
+					href="https://linkedin.com/in/omarfkuri"
+					title="LinkedIn"
+				>
 					<img
 						class="icon"
 						src="/icon/linkedin.svg"
@@ -58,7 +67,10 @@ const { t } = Astro.props;
 				</a>
 			</li>
 			<li>
-				<a href="/">
+				<a
+					href="mailto:omarfkuri@gmail.com"
+					title={t.email}
+				>
 					<img
 						class="icon"
 						src="/icon/mail.svg"
