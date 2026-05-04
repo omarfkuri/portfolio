@@ -65,6 +65,39 @@ a
 	}
 }
 
+button
+{
+	all: unset;
+
+	color: @fg;
+	border: 1px solid @fg;
+	cursor: pointer;
+
+	font-size: .875em;
+	padding: .125em .25em;
+
+	transition: 100ms;
+
+	&:hover
+	{
+		color: @bg;
+		background-color: @fg;
+	}
+
+	&:active
+	{
+		color: @bg;
+		background-color: @fg2;
+		border-color: @fg2;
+	}
+
+	&:disabled
+	{
+		color: @fg2;
+		border-color: @fg2;
+	}
+}
+
 .dark
 {
 	*
