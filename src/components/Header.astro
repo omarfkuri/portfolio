@@ -18,6 +18,24 @@ const { t } = Astro.props;
 	<nav>
 		<ul>
 			<li>
+				<a class="icon-link" href="/#projects">
+					Projects
+				</a>
+			</li>
+			<li>
+				<a class="icon-link" href="/#about">
+					About
+				</a>
+			</li>
+			<li>
+				<a class="icon-link" href="/#services">
+					Services
+				</a>
+			</li>
+		</ul>
+
+		<ul>
+			<li>
 				<a class="icon-link" href="/">
 					<img
 						class="icon"
@@ -62,9 +80,9 @@ const { t } = Astro.props;
 		display: flex;
 		flex-direction: column;
 		align-items: center;
-		gap: 2.5em;
+		gap: 3em;
 
-		padding: 3em;
+		padding: 4em 1em 1em;
 	}
 
 	.top
@@ -76,6 +94,14 @@ const { t } = Astro.props;
 
 	nav
 	{
+		display: flex;
+		flex-direction: row;
+		align-items: center;
+		justify-content: space-between;
+
+		font-size: .75em;
+		width: 100%;
+
 		ul, li
 		{
 			all: unset;
@@ -99,6 +125,11 @@ const { t } = Astro.props;
 				img
 				{
 					width: 1em;
+				}
+
+				&:not(:hover)
+				{
+					opacity: .8;
 				}
 			}
 		}
