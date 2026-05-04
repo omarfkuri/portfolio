@@ -118,6 +118,13 @@ const { t } = Astro.props;
 		font-size: .75em;
 		width: 100%;
 
+		@media screen and (max-width: 800px)
+		{
+			flex-direction: column;
+			justify-content: center;
+			gap: 1em;
+		}
+
 		ul, li
 		{
 			all: unset;
