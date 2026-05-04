@@ -17,9 +17,9 @@ const { t } = Astro.props;
 			{t.items.map(({title, body}) => {
 
 				return (
-					<article class="dark">
+					<article class="dark-bg">
 						<h3>{title}</h3>
-						<p>{body}</p>
+						{/*<p>{body}</p>*/}
 					</article>
 				)
 
@@ -40,7 +40,7 @@ const { t } = Astro.props;
 		@media (max-width: 800px)
 		{
 			display: flex;
-			flex-direction: column;
+			flex-wrap: wrap;
 		}
 	}
 

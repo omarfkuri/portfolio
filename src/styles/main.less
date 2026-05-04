@@ -11,9 +11,11 @@
 
 body
 {
+	margin: 0;
+
 	font: 24px sans-serif;
 	color: @fg;
-	background-color: @bg;
+	background-color: @bg2;
 }
 
 h1, h2, h3, h4, h5, h6
@@ -30,7 +32,15 @@ p
 
 img.icon
 {
+  -webkit-user-select: none;
+	user-select: none;
+
 	@media (prefers-color-scheme: dark)
+	{
+		filter: invert(100%);
+	}
+
+	.dark &
 	{
 		filter: invert(100%);
 	}
@@ -57,14 +67,7 @@ a
 
 .dark
 {
-	background-color: @fg;
-
-	@media (prefers-color-scheme: dark)
-	{
-		background-color: @bg;
-	}
-
-	> *
+	*
 	{
 		color: @bg;
 
@@ -72,5 +75,17 @@ a
 		{
 			color: @fg;
 		}
+	}
+}
+
+.dark-bg
+{
+	.dark();
+
+	background-color: @fg;
+
+	@media (prefers-color-scheme: dark)
+	{
+		background-color: @bg2;
 	}
 }

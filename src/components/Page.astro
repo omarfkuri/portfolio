@@ -37,11 +37,11 @@ const { t } = Astro.props;
 	<Header t={t.header}/>
 
 	<main>
+		<Projects t={t.main.projects}/>
+
 		<About t={t.main.about}/>
 
 		<Services t={t.main.services}/>
-
-		<Projects t={t.main.projects}/>
 	</main>
 
 	<Footer t={t.footer}/>
@@ -49,12 +49,17 @@ const { t } = Astro.props;
 </html>
 
 <style lang="less">
+	@import (reference) "../styles/vars.less";
 	
 	main
 	{
 		display: flex;
 		flex-direction: column;
 		gap: 1.5em;
+
+		padding: 1.5em .5em;
+
+		background-color: @bg;
 	}
 
 </style>
