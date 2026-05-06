@@ -88,7 +88,7 @@ export default {
 						+ "itaque beatae ullam, nemo aperiam, molestias obcaecati!",
 					images: [],
 					links: {
-						repo: "https://github.com/omarfkuri"
+						repo: "https://github.com/omarfkuri/butterfly"
 					}
 				},
 				{
@@ -98,7 +98,7 @@ export default {
 						+ "itaque beatae ullam, nemo aperiam, molestias obcaecati!",
 					images: [],
 					links: {
-						repo: "https://github.com/omarfkuri"
+						repo: "https://github.com/omarfkuri/planet-matter"
 					}
 				},
 				{

@@ -88,17 +88,17 @@ export default {
 						+ "itaque beatae ullam, nemo aperiam, molestias obcaecati!",
 					images: [],
 					links: {
-						repo: "https://github.com/omarfkuri"
+						repo: "https://github.com/omarfkuri/butterfly"
 					}
 				},
 				{
-					title: "Projecto de Voxeles",
+					title: "Proyecto de Voxeles",
 					body: "Lorem ipsum dolor sit amet consectetur adipisicing elit. "
 						+ "Ut, quaerat rerum, nesciunt totam maxime sint assumenda "
 						+ "itaque beatae ullam, nemo aperiam, molestias obcaecati!",
 					images: [],
 					links: {
-						repo: "https://github.com/omarfkuri"
+						repo: "https://github.com/omarfkuri/planet-matter"
 					}
 				},
 				{
