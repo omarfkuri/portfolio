@@ -1,0 +1,88 @@
+---
+import Footer from "../components/Footer.astro";
+import "../styles/main.less"
+
+const {frontmatter} = Astro.props;
+---
+
+<head>
+  <meta charset="utf-8" />
+  <!-- <link rel="icon" type="image/svg+xml" href="/favicon.svg" /> -->
+  <!-- <link rel="icon" href="/favicon.ico" /> -->
+  <meta name="viewport" content="width=device-width" />
+  <meta name="generator" content={Astro.generator} />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Doto:wght@100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+  <title>FKuri – {frontmatter.title}</title>
+</head>
+
+<header class="dark">
+  <nav class="top">
+    <a href="/">←</a>
+  </nav>
+  <div class="bottom">
+    <h1>{frontmatter.title}</h1>
+    <p class="content">{frontmatter.description}</p>
+  </div>
+</header>
+
+<main>
+  <div class="content">
+    <slot />
+  </div>
+</main>
+
+<Footer />
+
+<style lang="less">
+  @import (reference) "../styles/vars.less";
+
+  header
+  {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    .top
+    {
+      display: flex;
+
+      width: 100%;
+      padding: .5em;
+
+      a
+      {
+        text-decoration: none;
+      }
+    }
+
+    .bottom
+    {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: .5em;
+      padding: 3em .5em;
+    }
+  }
+
+  main
+  {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+
+    padding: 1.5em .5em;
+
+    background-color: @bg;
+
+    min-height: 100vh;
+    width: 100%;
+  }
+
+</style>
