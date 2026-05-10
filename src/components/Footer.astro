@@ -1,14 +1,3 @@
----
-import type { FooterTranslations } from '../i18n/translation';
-
-
-interface Props {
-	t: FooterTranslations
-}
-
-const { t } = Astro.props;
----
-
 <footer>
 	<div class="top">
 		<ul>
@@ -48,7 +37,7 @@ const { t } = Astro.props;
 		</ul>
 	</div>
 	<div class="bottom">
-		{t.content}
+		Omar F. Kuri | 2026
 	</div>
 </footer>
 

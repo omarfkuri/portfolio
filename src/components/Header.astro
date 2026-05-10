@@ -1,18 +1,7 @@
----
-import type { HeaderTranslations } from '../i18n/translation';
-
-
-interface Props {
-	t: HeaderTranslations
-}
-
-const { t } = Astro.props;
----
-
 <header class="dark">
 	<a class="top" href="">
-		<h1>{t.heading}</h1>
-		<p>{t.description}</p>
+		<h1>Omar F. Kuri</h1>
+		<p>Full Stack Developer</p>
 	</a>
 
 	<nav>
@@ -21,19 +10,19 @@ const { t } = Astro.props;
 				<a 
 					href="#projects"
 					title="Projects"
-				>{t.sectionTitles.projects}</a>
+				>Projects</a>
 			</li>
 			<li>
 				<a 
 					href="#about"
 					title="About"
-				>{t.sectionTitles.about}</a>
+				>About</a>
 			</li>
 			<li>
 				<a 
 					href="#services"
 					title="Services"
-				>{t.sectionTitles.services}</a>
+				>Services</a>
 			</li>
 		</ul>
 
@@ -71,7 +60,7 @@ const { t } = Astro.props;
 			<li>
 				<a
 					href="mailto:omarfkuri@gmail.com"
-					title={t.email}
+					title="Email"
 				>
 					<img
 						class="icon"
@@ -79,7 +68,7 @@ const { t } = Astro.props;
 						loading="eager"
 						alt="Mail logo"
 					/>
-					<span class="text">{t.email}</span>
+					<span class="text">Email</span>
 				</a>
 			</li>
 		</ul>

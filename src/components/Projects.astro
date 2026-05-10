@@ -1,5 +1,4 @@
 ---
-import type { ProjectsTranslations } from '../i18n/translation';
 const projects = (Object.values(
 	import.meta.glob('../pages/projects/*.md', { eager: true })
 ) as {
@@ -12,17 +11,11 @@ const projects = (Object.values(
 	}
 }[])
 .sort((a, b) => a.frontmatter.order - b.frontmatter.order);
-
-interface Props {
-	t: ProjectsTranslations
-}
-
-const { t } = Astro.props;
 ---
 
 <section id="projects">
 	<div class="content">
-		<h2>{t.title}</h2>
+		<h2>Projects</h2>
 	</div>
 
 	<div id="list">
