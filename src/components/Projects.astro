@@ -1,6 +1,17 @@
 ---
 import type { ProjectsTranslations } from '../i18n/translation';
-
+const projects = (Object.values(
+	import.meta.glob('../pages/projects/*.md', { eager: true })
+) as {
+	frontmatter:
+	{
+		order: number
+		title: string
+		description: string
+		url: string
+	}
+}[])
+.sort((a, b) => a.frontmatter.order - b.frontmatter.order);
 
 interface Props {
 	t: ProjectsTranslations
@@ -15,15 +26,11 @@ const { t } = Astro.props;
 	</div>
 
 	<div id="list">
-		{t.items.map(({title, body, links}) => (
+		{projects.map((proj) => (
 			<article>
-				<h3>{title}</h3>
-				<p>{body}</p>
-				<div class="links">
-					{Object.entries(links).map(([kind, url]) => (
-						<a href={url}>{kind}</a>
-					))}
-				</div>
+				<h3>{proj.frontmatter.title}</h3>
+				<p>{proj.frontmatter.description}</p>
+				<a href={`/projects/${proj.frontmatter.url}`}>View</a>
 			</article>
 		))}
 	</div>
