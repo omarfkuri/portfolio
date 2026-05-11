@@ -12,7 +12,7 @@ Butterfly is a microblogging web application that gives users the ability to sha
 This project includes an SRS (Software Requirements Specification), which is allowing an organized and scalable path for development. A software architecture document has also been
 redacted to specify the structure of the application to developers. Contracts are established between services internally and between the system and the public to ensure correct communication and prevent errors. The UI/UX prototype is constructed using Figma, which can be found here. The implementation of this project is currently in progress.
 
-The source of this project can be found on [GitHub](https://github.com/omarfkuri/butterfly). A live MVP from a previous source can be found [here].
+The source of this project can be found on [GitHub](https://github.com/omarfkuri/butterfly).
 ## Architecture
 
 This app follows a microservices architecture following a CQRS (Command Query Responsibility Segregation) pattern. Actions are posted through a front end application or directly through the API endpoints. The API gateway eventually handles those actions by taking care of authentication and redirecting the requests to the corresponding internal service.
